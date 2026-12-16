@@ -306,7 +306,7 @@ export function openSearchEnginePage(qkey_id: Qkey["id"]) {
     if (!qkey) return null;
 
     const query = encodeURIComponent(qkey.title);
-    const url = `https://www.google.com/search?q=${query}`;
+    const url = `https://www.google.com/search?q=${query}&udm=14`;
     browser.tabs.create({ url });
 }
 
